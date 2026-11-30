@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LINKS株式会社</title>
+    <style>
+        :root {
+            --primary-color: #2563eb;
+            --dark-color: #1e293b;
+            --light-color: #f8fafc;
+            --gray-color: #64748b;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            color: var(--dark-color);
+            line-height: 1.7;
+            background-color: #fff;
+        }
+        header {
+            background: linear-gradient(135deg, #1e293b 0%, #0f172a 100%);
+            color: #fff;
+            text-align: center;
+            padding: 80px 20px;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 15px;
+            letter-spacing: 2px;
+        }
+        header p {
+            font-size: 1.2rem;
+            color: #94a3b8;
+        }
+        .container {
+            max-width: 900px;
+            margin: 0 auto;
+            padding: 60px 20px;
+        }
+        section {
+            margin-bottom: 60px;
+        }
+        h2 {
+            font-size: 1.8rem;
+            color: var(--dark-color);
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 10px;
+            margin-bottom: 30px;
+        }
+        .about-box {
+            background: var(--light-color);
+            padding: 30px;
+            border-radius: 8px;
+        }
+        .about-box p {
+            margin-bottom: 20px;
+        }
+        .about-list {
+            list-style: none;
+        }
+        .about-list li {
+            padding: 8px 0;
+            border-bottom: 1px solid #e2e8f0;
+        }
+        .about-list li:last-child {
+            border-bottom: none;
+        }
+        .grid-4 {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: var(--light-color);
+            padding: 20px;
+            border-radius: 8px;
+            border-top: 4px solid var(--primary-color);
+        }
+        .card h3 {
+            margin-bottom: 10px;
+            font-size: 1.1rem;
+        }
+        .card p {
+            font-size: 0.95rem;
+            color: var(--gray-color);
+        }
+        footer {
+            background: var(--dark-color);
+            color: #94a3b8;
+            text-align: center;
+            padding: 30px 20px;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>LINKS株式会社</h1>
+        <p>つながる想い、広がる世界。動画の力で、人と人をLINKする。</p>
+    </header>
+
+    <div class="container">
+        <section>
+            <h2>About Us</h2>
+            <div class="about-box">
+                <p>LINKS株式会社は、動画配信を通じて次世代のエンターテインメントを創造する事務所です。所属クリエイターと共に「伝えたい」を「伝わる」に変える映像表現を追求します。</p>
+                <ul class="about-list">
+                    <li><strong>設立：</strong>令和6年7月8日</li>
+                    <li><strong>所在地：</strong>兵庫県神戸市中央区中山手通2丁目10-5永都ビル神戸本館6階6B</li>
+                    <li><strong>代表：</strong>永澤 将弥</li>
+                </ul>
+            </div>
+        </section>
+
+        <section>
+            <h2>Services</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>動画制作・編集</h3>
+                    <p>商品紹介やイベント映像、チャンネル動画などを高品質で制作します。</p>
+                </div>
+                <div class="card">
+                    <h3>ライブ配信サポート</h3>
+                    <p>YouTubeやTwitchでのライブ配信環境を構築・運営します。</p>
+                </div>
+                <div class="card">
+                    <h3>チャンネル運営代行</h3>
+                    <p>投稿管理、サムネ制作、データ分析までワンストップで支援します。</p>
+                </div>
+                <div class="card">
+                    <h3>コンサルティング</h3>
+                    <p>企業コラボやSNS拡散を含め、戦略的な動画活用をサポートします。</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>配信ジャンル</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>ゲーム実況</h3>
+                </div>
+                <div class="card">
+                    <h3>ライフスタイルVlog</h3>
+                </div>
+                <div class="card">
+                    <h3>音楽配信</h3>
+                </div>
+                <div class="card">
+                    <h3>ASMR</h3>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2>Portfolio</h2>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>企業コラボ企画</h3>
+                    <p>大手ゲーム会社とのタイアップ配信を実施。</p>
+                </div>
+                <div class="card">
+                    <h3>広告動画制作</h3>
+                    <p>YouTube広告用動画が再生回数120万回突破。</p>
+                </div>
+                <div class="card">
+                    <h3>イベント配信</h3>
+                    <p>自社制作イベント「LINKS FES」オンライン来場者10万人。</p>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <footer>
+        <p>&copy; 2025 LINKS株式会社 | プライバシーポリシー | 利用規約</p>
+    </footer>
+
+</body>
+</html>
